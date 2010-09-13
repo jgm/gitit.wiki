@@ -1,7 +1,5 @@
 Courtesy of Jinjing Wang:
 
-Note:  the library branch of gitit is required.
-
 <pre>
 import Hack
 import Hack.Contrib.Middleware.ContentLength
