@@ -1,1 +1,2 @@
-Welcome to the gitit wiki!
+For discussions and questions go to
+"Gitits Google Group":http://groups.google.com/group/gitit-discuss
