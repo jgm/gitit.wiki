@@ -1,5 +1,5 @@
 For discussions and questions go to
-"Gitits Google Group":http://groups.google.com/group/gitit-discuss
+"Gitit's Google Group":http://groups.google.com/group/gitit-discuss
 
 For more information about installation on Ubuntu:
 "Gitit on Ubuntu":http://gitit.johnmacfarlane.net/Gitit+on+Ubuntu
