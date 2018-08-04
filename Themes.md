@@ -17,3 +17,9 @@ Winter Theme
 Code: [custom.css](https://gist.github.com/2220235)
 
 ![Screenshot](http://i.imgur.com/DcLc0l.png)
+
+Semantic UI Theme (WIP)
+---
+Code: https://gitlab.com/pojntfx/incubator/tree/master/packages/libresat-wiki
+
+![Screenshot](https://gitlab.com/pojntfx/incubator/raw/master/packages/libresat-wiki/screenshots/front-page.png)
