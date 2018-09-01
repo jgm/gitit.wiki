@@ -4,4 +4,7 @@ For discussions and questions go to
 For more information about installation on Ubuntu:
 "Gitit on Ubuntu":http://gitit.johnmacfarlane.net/Gitit+on+Ubuntu
 
+For more information about installation on Kubernetes:
+"LibreSat Distribution of Gitit on Kubernetes using Helm":https://gitlab.com/libresat/libresat/tree/master/packages/wiki
+
 Jinjing Wang has shown us how to use [[gitit with hack|gititwithhack]].
