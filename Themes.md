@@ -24,11 +24,13 @@ License: Not specified
 
 ![Screenshot of winter theme](http://i.imgur.com/DcLc0l.png)
 
-## Semantic UI Theme for the LibreSat Distribution of Gitit
+## LibreSat Distribution of Gitit (Semantic UI)
 
 Code: https://gitlab.com/libresat/libresat/tree/master/packages/wiki
 
 License: [AGPL-3.0](https://www.gnu.org/licenses/agpl.html)
+
+![Screenshot of Semantic UI Theme](https://gitlab.com/libresat/libresat/raw/master/packages/wiki/screenshots/editor.png)
 
 Lighthouse Score: 42 | 100 | 90 | 93 | 100
 
@@ -38,6 +40,4 @@ Other notable features:
 - Works offline without installation
 - Shows "Add to homescreen" banner for installation as PWA
 - Includes Docker container and Helm Chart for Kubernetes Deployment
-- Includes user instructions for cloning and downloading the wikidata repo
-
-![Screenshot of semantic ui theme](https://gitlab.com/libresat/libresat/raw/add_helm_charts/packages/wiki/screenshots/home.png)
+- Includes user instructions for cloning and downloading the `wikidata` repo
