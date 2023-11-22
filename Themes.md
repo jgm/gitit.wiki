@@ -26,11 +26,13 @@ License: Not specified
 
 ## LibreSat Distribution of Gitit (Semantic UI)
 
-Code: https://gitlab.com/libresat/libresat/tree/master/packages/wiki
+Code: 
+* https://gitlab.com/libresat/libresat/tree/master/packages/wiki (dead link)
+* https://github.com/pojntfx/libresat/tree/master/packages/wiki
 
 License: [AGPL-3.0](https://www.gnu.org/licenses/agpl.html)
 
-![Screenshot of Semantic UI Theme](https://gitlab.com/libresat/libresat/raw/master/packages/wiki/screenshots/editor.png)
+![Screenshot of Semantic UI Theme](https://github.com/pojntfx/libresat/blob/master/packages/wiki/screenshots/editor.png)
 
 Lighthouse Score: 42 | 100 | 90 | 93 | 100
 
